@@ -1,0 +1,170 @@
+/* style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+h1,
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    justify-content: center;
+
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    min-width: 220px;
+
+    padding: 12px;
+
+    border: 2px solid #ddd;
+    border-radius: 10px;
+
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+#searchBtn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#locationBtn {
+    background-color: #2196F3;
+    color: white;
+}
+
+.weather-card {
+    margin-top: 20px;
+
+    background: #f8f9fa;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    text-align: center;
+}
+
+.weather-card img {
+    width: 100px;
+}
+
+.weather-card h2 {
+    margin-bottom: 15px;
+}
+
+.weather-card p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.recent-section {
+    margin-bottom: 25px;
+}
+
+.recent-searches {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 10px;
+}
+
+.recent-searches button {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.forecast-container {
+    margin-top: 20px;
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+
+    gap: 15px;
+}
+
+.forecast-card {
+    background-color: #f8f9fa;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+.forecast-card img {
+    width: 60px;
+}
+
+.forecast-card p {
+    margin: 6px 0;
+}
+
+@media (max-width: 600px) {
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    input,
+    button {
+        width: 100%;
+    }
+}
